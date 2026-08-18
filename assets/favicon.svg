@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 56" role="img" aria-label="Property Management Solutions">
+  <rect width="64" height="56" rx="8" fill="#12261C"/>
+  <path d="M8 34 L22 18 L28 24 V42 H12 V34 Z" fill="#E8F0C8"/>
+  <path d="M26 32 L40 16 L54 32 V42 H30 V32 Z" fill="#A3CF62"/>
+  <rect x="20" y="28" width="5" height="5" fill="#12261C"/>
+  <rect x="18.5" y="16" width="2.2" height="6" fill="#E8F0C8"/>
+  <rect x="47.5" y="16" width="2.2" height="6" fill="#A3CF62"/>
+</svg>
